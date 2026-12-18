@@ -1,0 +1,4 @@
+I've named this project as "online streaming platform"
+It is a movie streaming website that lists out all the movies
+
+All the best !!
